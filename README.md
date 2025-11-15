@@ -20,5 +20,6 @@ EXAMEN MASTER [ NOM:AMANOUZ PRENOM:ACHWAK]
    - `GET / DELETE sur /api/tasks/{id}`
    - `GET / POST sur /api/tasks`
 3.  ##ETAPE NUMERO 3:
-**Application des Bonnes Pratiques sur le UserService :**  (3 points)
-   Amélioration de `UserService` avec une couche d’abstraction, des mappers et des DTO.
+**Application sur le UserService :** 
+    -Amélioration de `UserService` avec une couche d’abstraction, des mappers et des DTO.
+    -Mise en place de Feign
