@@ -11,8 +11,9 @@ import java.util.List;
 @Table(name = "tasks")
 @Data
 @NoArgsConstructor
-@AllArgsConstructor
+@AllArgsConstructor // constructeur complet avec id
 public class Task {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -28,5 +29,13 @@ public class Task {
 
     public enum TaskStatus {
         OUVERTE, EN_COURS, TERMINEE
+    }
+
+    // Constructeur pratique sans id (pour créer avant persistance)
+    public Task(String titre, String description, TaskStatus statut, List<Long> userIds) {
+        this.titre = titre;
+        this.description = description;
+        this.statut = statut;
+        this.userIds = userIds;
     }
 }
