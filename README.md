@@ -19,3 +19,6 @@ EXAMEN MASTER [ NOM:AMANOUZ PRENOM:ACHWAK]
    - j'ai fais implementation du `TaskService` pour gérer les tâches au travers d'une API REST simple : 
    - `GET / DELETE sur /api/tasks/{id}`
    - `GET / POST sur /api/tasks`
+3.  ##ETAPE NUMERO 3:
+**Application des Bonnes Pratiques sur le UserService :**  (3 points)
+   Amélioration de `UserService` avec une couche d’abstraction, des mappers et des DTO.
