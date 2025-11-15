@@ -18,4 +18,11 @@ public class User {
     private String nom;
     private String prenom;
     private String email;
+
+    // Constructeur pratique sans id
+    public User(String nom, String prenom, String email) {
+        this.nom = nom;
+        this.prenom = prenom;
+        this.email = email;
+    }
 }

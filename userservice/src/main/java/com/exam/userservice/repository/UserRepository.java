@@ -6,4 +6,6 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public interface UserRepository extends JpaRepository<User, Long> {
+    // Pas besoin d'ajouter de méthodes pour l'instant, JpaRepository fournit :
+    // save, findAll, findById, delete, etc.
 }
