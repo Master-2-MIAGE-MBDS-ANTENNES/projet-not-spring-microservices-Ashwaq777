@@ -10,3 +10,12 @@ EXAMEN MASTER [ NOM:AMANOUZ PRENOM:ACHWAK]
      GET /api/users/{id}
      POST /api/users
      DELETE /api/users/{id}
+
+   ##ETAPE NUMERO 2 : 
+   **Réalisation du TaskService :** 
+   -j'ai fais la creation de module taskservice
+   - j'ai fais implementation de taskRepository
+   - j'ai fais implementation de taskController
+   - j'ai fais implementation du `TaskService` pour gérer les tâches au travers d'une API REST simple : 
+   - `GET / DELETE sur /api/tasks/{id}`
+   - `GET / POST sur /api/tasks`
